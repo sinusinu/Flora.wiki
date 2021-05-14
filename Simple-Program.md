@@ -74,7 +74,7 @@ namespace FloraTest {
 - `Resize(int width, int height)`
   - This function is called when your app resizes.
 - `Render(float delta)`
-  - This function is called when the "main loop" of your game logic should happen.
+  - This function is called when the "main loop" of your game logic and screen drawing routines should be executed.
   - `Gfx.Begin()` and `Gfx.End()` makes the application draw the screen. Leave it as is for now.
 - `Dispose()`
   - This function is called when your app should clean up.
