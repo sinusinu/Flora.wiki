@@ -17,12 +17,14 @@ This document assumes that you have already installed .NET 5 SDK or newer.
 3. Inside `<PropertyGroup>`, Insert following line:
 ```csproj
 <PlatformTarget>x64</PlatformTarget>
+<Platforms>x64</Platforms>
 ```
 Like this:
 ```csproj
 <PropertyGroup>
     ...
     <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
     ...
 </PropertyGroup>
 ```
