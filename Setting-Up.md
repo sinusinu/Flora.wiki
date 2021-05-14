@@ -12,6 +12,6 @@ Providing any easier way to setup(e.g. NuGet Package) won't be considered until 
 
 ## Setting up your project
 
-with Visual Studio
+[with Visual Studio](https://github.com/sinusinu/Flora/wiki/Setting-Up-with-Visual-Studio)
 
-with .NET CLI
+[with .NET CLI](https://github.com/sinusinu/Flora/wiki/Setting-Up-with-.NET-CLI)
