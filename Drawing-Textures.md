@@ -127,5 +127,5 @@ Now we're drawing part of `texture` on (0, 100)!
 - `width` is the width of drawn `texture`. can be used to stretch or squish `texture` horizontally.
 - `height` is the height of drawn `texture`. can be used to stretch or squish `texture` vertically.
 - `rotation` is the angle `texture` should be rotated in degrees.
-- `pivotX` and `pivotY` is the pivot point of the rotation. if set to `width / 2`, `height / 2` respectively, `texture` will rotate with central pivot.
+- `pivotX` and `pivotY` is the pivot point of the rotation. if set to `width / 2`, `height / 2` respectively, `texture` will rotate around central pivot.
 - `flip` sets if `texture` should be flipped horizontally or vertically. It is bitmask, so both axis can be flipped using `FlipMode.Horizontal | FlipMode.Vertical`.
