@@ -4,7 +4,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 
 # Getting Started
 - [Setting Up](https://github.com/sinusinu/Flora/wiki/Setting-Up)
-- Hello World
+- [Simple Program](https://github.com/sinusinu/Flora/wiki/Simple-Program)
 - Using Screen
 
 # Graphics
