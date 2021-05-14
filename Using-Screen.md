@@ -154,6 +154,6 @@ namespace FloraTest {
 
 Same deal as `ScreenA`, but `ScreenB` sets current screen to `ScreenA` every frame.
 
-Now if you launch this app, you will see two screens quickly switching between them via Console. Screen doesn't draw anything yet because we draw nothing on it.
+Now if you launch this app, you will see two screens quickly switching between them via Console. Nothing is being drawn on screen yet because we draw nothing on it.
 
 You can use `IScreen` this way to easily implement screens!
