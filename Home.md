@@ -8,7 +8,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 - [Implementing Screen](https://github.com/sinusinu/Flora/wiki/Implementing-Screen)
 
 # Graphics
-- Drawing Textures
+- [Drawing Textures](https://github.com/sinusinu/Flora/wiki/Drawing-Textures)
 - Drawing Texts
 - Using View
 
