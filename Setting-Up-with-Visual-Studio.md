@@ -57,7 +57,9 @@ By using simple post-build event, we can automate copying process.
 4. Open `Build Events` pane.
 
 5. Copy-paste this line into `Post-build event command line:`:<br/>
-`xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y`
+```cmd
+xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
+```
 
 6. Save.
 
