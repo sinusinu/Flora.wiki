@@ -77,4 +77,4 @@ namespace FloraTest {
 - `Dispose()`
   - This function is called when your app should clean up.
 
-For now, there is no function so this will show white, empty window. Try running it!
+Since there is no code to execute, this code will show an empty window. Try running it!
