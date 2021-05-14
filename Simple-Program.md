@@ -52,7 +52,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            
+            Gfx.Begin();
+            Gfx.End();
         }
 
         public override void Dispose() {
@@ -74,6 +75,7 @@ namespace FloraTest {
   - This function is called when your app resizes.
 - `Render(float delta)`
   - This function is called when the "main loop" of your game logic should happen.
+  - `Gfx.Begin()` and `Gfx.End()` makes the application draw the screen. Leave it as is for now.
 - `Dispose()`
   - This function is called when your app should clean up.
 
