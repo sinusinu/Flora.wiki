@@ -104,9 +104,9 @@ You can see that `IScreen` interface have all the same functions with `Applicati
 
 That's because Flora guarantees to be already initialized when any of `IScreen`-inheriting object is being constructed. So any preparation can be done in constructor, instead of having separate `Prepare` function.
 
-It is important for screen to keep the reference of `MyCore` alive by passing it around - or there will be no way to change to another screen.
+It is important for screens to keep the reference of `MyCore` alive by passing it around - or there will be no way to change the screen.
 
-What it's doing: `ScreenA` sets current screen to `ScreenB` every frame.
+For now, `ScreenA` sets current screen to `ScreenB` every `Render` call.
 
 ## ScreenB.cs
 
@@ -152,7 +152,7 @@ namespace FloraTest {
 }
 ```
 
-Same deal as `ScreenA`, but `ScreenB` sets current screen to `ScreenA` every frame.
+Same deal as `ScreenA`, but `ScreenB` sets current screen to `ScreenA` every `Render` call.
 
 Now if you launch this app, you will see two screens quickly switching between them via Console. Nothing is being drawn on screen yet because we draw nothing on it.
 
