@@ -5,7 +5,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 # Getting Started
 - [Setting Up](https://github.com/sinusinu/Flora/wiki/Setting-Up)
 - [Simple Program](https://github.com/sinusinu/Flora/wiki/Simple-Program)
-- [Using Screen](https://github.com/sinusinu/Flora/wiki/Using-Screen)
+- [Implementing Screen](https://github.com/sinusinu/Flora/wiki/Implementing-Screen)
 
 # Graphics
 - Drawing Textures
