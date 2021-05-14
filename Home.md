@@ -10,6 +10,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 # Graphics
 - [Drawing Textures](https://github.com/sinusinu/Flora/wiki/Drawing-Textures)
 - Drawing Texts
+- More of Gfx
 - Using View
 
 # Input
