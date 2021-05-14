@@ -57,6 +57,8 @@ Flora uses top-left origin coordinate. (0, 0) is the most top-left spot, x-posit
 
 Because `Texture` handles low-level resources, it must be disposed by calling `Dispose` function after use. Best way to do it is calling it in `ApplicationCore`'s `Dispose` function, as both `ApplicationCore` and `Texture` gets cleaned up at the same time.
 
+Oh, by the way, `Gfx.Begin(0, 0, 0)` clears screen with black color. We'll see about this some time later.
+
 # TextureRegion
 
 `TextureRegion` can be used to draw a part of texture.
