@@ -61,6 +61,25 @@ By using simple post-build event, we can automate copying process.
 
 6. Save.
 
+7. Place these files into `extlibs` folder.<br/>
+:warning: Get 64-bit version of these.
+
+```
+SDL2.dll
+
+SDL2_image.dll
+- libjpeg-9.dll
+- libpng16-16.dll
+- libtiff-5.dll
+- libwebp-7.dll
+- zlib1.dll
+
+SDL2_ttf.dll
+- libfreetype-6.dll
+
+soloud_x64.dll
+```
+
 ## All done!
 
 Now you may continue to Hello World.
