@@ -104,7 +104,7 @@ You can see that `IScreen` interface have all the same functions with `Applicati
 
 That's because Flora guarantees to be already initialized when any of `IScreen`-inheriting object is being constructed. So any preparation can be done in constructor, instead of having separate `Prepare` function.
 
-It is important for screen to keep the reference of `MyCore` alive - or there will be no way to change to another screen.
+It is important for screen to keep the reference of `MyCore` alive by passing it around - or there will be no way to change to another screen.
 
 What it's doing: `ScreenA` sets current screen to `ScreenB` every frame.
 
