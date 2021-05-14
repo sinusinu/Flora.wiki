@@ -1,7 +1,7 @@
 Normally, games have multiple "screen"s to do different works. (e.g. Title screen, Game screen, Settings screen...)<br/>
 To make implementing screen a bit easier, Flora provides `IScreen` interface. Let's try this one!
 
-Begin with [Simple program](https://github.com/sinusinu/Flora/wiki/Simple-Program):
+Begin with [Simple Program](https://github.com/sinusinu/Flora/wiki/Simple-Program):
 
 ## MyCore.cs
 
