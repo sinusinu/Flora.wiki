@@ -1,0 +1,80 @@
+Let's write a simple program using Flora!
+
+In this document, the project is using the namespace `FloraTest`. Be aware of that before you copy-paste.
+
+## Program.cs
+
+Change existing `Program.cs` code to this:
+
+```cs
+using Flora;
+
+namespace FloraTest {
+    class Program {
+        static void Main(string[] args) {
+            ApplicationConfiguration config = new ApplicationConfiguration();
+            MyCore core = new MyCore();
+            new FloraApplication(core, config);
+        }
+    }
+}
+```
+
+With `using Flora`, we can use:
+- `ApplicationConfiguration`: Contains launch configuration for this app. For now we are using default values.
+- `MyCore`: We will take a look at this shortly after.
+- `FloraApplication`: Starts the application with given `ApplicationCore` and `ApplicationConfiguration`.
+
+## MyCore.cs
+
+Create a new class file named `MyCore.cs`. Fill it with this:
+
+```cs
+using Flora;
+using Flora.Gfx;
+
+namespace FloraTest {
+    class MyCore : ApplicationCore {
+        public override void Prepare() {
+            
+        }
+
+        public override void Pause() {
+            
+        }
+
+        public override void Resume() {
+            
+        }
+
+        public override void Resize(int width, int height) {
+            
+        }
+
+        public override void Render(float delta) {
+            
+        }
+
+        public override void Dispose() {
+            
+        }
+    }
+}
+```
+
+`MyCore` inherits `ApplicationCore`, which provide functions that works as the main logic of your application.
+`ApplicationCore` provides 6 functions you can override:
+- `Prepare()`
+  - This function is called when your core is being created. Difference between the constructor and `Prepare()` is that in `Prepare()`, Flora is guaranteed to be already initialized - so you can use functions of Flora to prepare "Flora things" e.g. `Texture` or `Music`.
+- `Pause()`
+  - This function is called when your app loses focus.
+- `Resume()`
+  - This function is called when your app gains focus.
+- `Resize(int width, int height)`
+  - This function is called when your app resizes.
+- `Render(float delta)`
+  - This function is called when the "main loop" of your game logic should happen.
+- `Dispose()`
+  - This function is called when your app should clean up.
+
+For now, there is no function so this will show white, empty window. Try running it!
