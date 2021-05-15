@@ -46,11 +46,11 @@ namespace FloraTest {
 }
 ```
 
-You will see the text "Hello Flora!" written on top-left corner of screen.
+You will see the text "Hello Flora!" written on top-left corner of the screen.
 
-`new Font(PathUtils.Relative("font.ttf"), 24)` creates a font from file of `font.ttf` and size of 24.
+`new Font(PathUtils.Relative("font.ttf"), 24)` creates a font from file `font.ttf` and size of 24.
 
-To draw text using created font, call `Font.Draw`. Notice that we are using `Draw` call from `Font`, not `Gfx`.
+To draw text using created font, call `Font.Draw`. Notice that we are using `Draw` from `Font`, not `Gfx`.
 
 `Font` generates and caches needed glyphs on the fly, so there is no need to pre-generate anything.
 
