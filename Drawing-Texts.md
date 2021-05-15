@@ -58,6 +58,8 @@ To draw text using created font, call `Font.Draw`. Notice that we are using `Dra
 
 `Font` have some useful functions you can use.
 
+Continue with above program:
+
 ```cs
 using Flora;
 using Flora.Gfx;
