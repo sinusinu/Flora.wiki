@@ -84,4 +84,4 @@ soloud_x64.dll
 
 ## All done!
 
-Now you may continue to Hello World.
+Now you may continue to [[Simple Program]].
