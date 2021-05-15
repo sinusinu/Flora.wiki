@@ -46,7 +46,7 @@ namespace FloraTest {
 }
 ```
 
-You will see "Hello Flora!" written on top-left corner of screen.
+You will see the text "Hello Flora!" written on top-left corner of screen.
 
 `new Font(PathUtils.Relative("font.ttf"), 24)` creates a font from file of `font.ttf` and size of 24.
 
