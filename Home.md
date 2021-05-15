@@ -10,7 +10,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 
 # Graphics
 - [[Drawing Textures]]
-- Drawing Texts
+- [[Drawing Texts]]
 - More of Gfx
 - Using View
 
