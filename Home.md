@@ -11,8 +11,8 @@ Flora is still in early development, so you should expect this wiki to go outdat
 # Graphics
 - [[Drawing Textures]]
 - [[Drawing Texts]]
-- More of Gfx
 - Using View
+- [[More of Gfx]]
 
 # Input
 - Handling Keyboard and Mouse
