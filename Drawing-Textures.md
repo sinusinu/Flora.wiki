@@ -55,7 +55,7 @@ On `Render`, `texture` is drawn at (x, y) coordinate of (0, 0).
 
 Flora uses top-left origin coordinate. (0, 0) is the most top-left spot, x-positive is right, y-positive is bottom.
 
-Oh, by the way, `Gfx.Begin(0, 0, 0)` clears screen with black color. We'll see about this some time later.
+By the way, `Gfx.Begin(0, 0, 0)` clears screen with black color. We'll see about this [[some time later|More of Gfx]].
 
 Because `Texture` handles low-level resources, it must be disposed by calling `Dispose` function after use. Best way to do it is calling it in `ApplicationCore`'s `Dispose` function, as both `ApplicationCore` and `Texture` gets cleaned up at the same time.
 
