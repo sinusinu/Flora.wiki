@@ -28,7 +28,7 @@ Gets the size of the window.
 
 ## SetClientSize
 
-`Gfx.SetClientSize(int, int);`
+`Gfx.SetClientSize(int width, int height);`
 
 Sets the size of the window. Does nothing when on fullscreen.
 
