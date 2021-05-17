@@ -40,7 +40,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
@@ -57,7 +57,7 @@ Flora uses top-left origin coordinate. (0, 0) is the most top-left spot, x-posit
 
 By the way, `Gfx.Begin(0, 0, 0)` clears screen with black color. We'll see about this [[some time later|More of Gfx]].
 
-Because `Texture` handles low-level resources, it must be disposed by calling `Dispose()` function after use. Best way to do it is calling it in `ApplicationCore`'s `Dispose()` function, as both `ApplicationCore` and `Texture` gets cleaned up at the same time.
+Because `Texture` handles low-level resources, it must be disposed by calling `Dispose()` function after use. Best way to do it is calling it in `ApplicationCore`'s `Cleanup()` function, making both `ApplicationCore` and `Texture` gets cleaned up at the same time.
 
 # TextureRegion
 
@@ -101,7 +101,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
