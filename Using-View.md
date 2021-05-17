@@ -56,9 +56,9 @@ namespace FloraTest {
 
 Newly created `View` must be applied to `Gfx` by calling `Gfx.SetView(view)` to be effective.
 
-After applying, you can draw just like you did previously; but the texture will be drawn a bit differently.
-
 `View` does not need to be disposed.
+
+After applying the view, you can draw just like you did previously; but the texture will be drawn a bit differently.
 
 ## How does the `View` work?
 
