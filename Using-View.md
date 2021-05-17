@@ -117,7 +117,8 @@ namespace FloraTest {
 }
 ```
 
-This will draw `texture` full screen.
+This will draw `texture` full screen, regardless of window size.<br/>
+If you can't resize the window, check out the [[Application Configuration]].
 
 `View.visibleLeft` and `View.visibleTop` gives current most top-left visible position.<br/>
 These values will be updated in sync when you move the view.
