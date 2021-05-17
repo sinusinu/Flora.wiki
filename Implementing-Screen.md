@@ -39,8 +39,8 @@ namespace FloraTest {
             }
         }
 
-        public override void Dispose() {
-            if (currentScreen != null) currentScreen.Dispose();
+        public override void Cleanup() {
+            if (currentScreen != null) currentScreen.Cleanup();
         }
 
         public void SetScreen(IScreen newScreen) {
@@ -93,7 +93,7 @@ namespace FloraTest {
             core.SetScreen(new ScreenB(core));
         }
 
-        public void Dispose() {
+        public void Cleanup() {
 
         }
     }
@@ -145,7 +145,7 @@ namespace FloraTest {
             core.SetScreen(new ScreenA(core));
         }
 
-        public void Dispose() {
+        public void Cleanup() {
 
         }
     }
