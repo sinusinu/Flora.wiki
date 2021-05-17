@@ -40,7 +40,7 @@ namespace FloraTest {
         }
 
         public override void Dispose() {
-
+            font.Dispose();
         }
     }
 }
@@ -53,6 +53,8 @@ You will see the text "Hello Flora!" written on top-left corner of the screen.
 To draw text using created font, call `Font.Draw`. Notice that we are using `Draw` from `Font`, not `Gfx`.
 
 `Font` generates and caches needed glyphs on the fly, so there is no need to pre-generate anything.
+
+Because `Font` also handles low-level resource, it must be disposed by calling `Dispose()` function after use.
 
 # Advanced uses
 
@@ -103,7 +105,7 @@ namespace FloraTest {
         }
 
         public override void Dispose() {
-
+            font.Dispose();
         }
     }
 }
