@@ -34,6 +34,7 @@ namespace FloraTest {
             if (currentScreen != null) currentScreen.Render(delta);
 
             if (pendingScreen != null) {
+                currentScreen.Cleanup();
                 currentScreen = pendingScreen;
                 pendingScreen = null;
             }
