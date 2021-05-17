@@ -45,7 +45,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
@@ -110,7 +110,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
@@ -175,7 +175,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
@@ -232,7 +232,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
@@ -289,7 +289,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             texture.Dispose();
         }
     }
