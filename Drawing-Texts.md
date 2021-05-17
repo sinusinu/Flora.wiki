@@ -54,7 +54,7 @@ To draw text using created font, call `Font.Draw`. Notice that we are using `Dra
 
 `Font` generates and caches needed glyphs on the fly, so there is no need to pre-generate anything.
 
-Because `Font` also handles low-level resource, it must be disposed by calling `Dispose()` function after use.
+Because `Font` also handles low-level resources, it must be disposed by calling `Dispose()` function after use.
 
 # Advanced uses
 
