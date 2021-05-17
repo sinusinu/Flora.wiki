@@ -39,7 +39,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             font.Dispose();
         }
     }
@@ -104,7 +104,7 @@ namespace FloraTest {
             Gfx.End();
         }
 
-        public override void Dispose() {
+        public override void Cleanup() {
             font.Dispose();
         }
     }
