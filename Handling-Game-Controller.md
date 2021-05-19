@@ -69,3 +69,5 @@ Then Flora will call these `IControllerHandler` functions:
   - Called when the button is pressed.
 - OnButtonUp(int which, ControllerButton button)
   - Called when the button is released.
+
+`which` refers to the ID of each controller. For more information, refer to SDL2's joystick instance ID.
