@@ -70,8 +70,8 @@ namespace FloraTest {
 }
 ```
 
-Our `MyCore` instance is now inheriting `IInputHandler`.<br/>
-Now this `MyCore` can be set as the active `IInputHandler` by calling `Input.SetInputHandler(this)`.
+Our `MyCore` is now inheriting `IInputHandler`.<br/>
+Now this `MyCore` instance can be set as the active `IInputHandler` by calling `Input.SetInputHandler(this)`.
 
 Flora will call these `IInputHandler` functions as the event occur:
 - `OnKeyDown(KeyCode)`
