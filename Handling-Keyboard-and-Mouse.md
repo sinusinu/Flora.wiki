@@ -90,6 +90,6 @@ Flora will call these `IInputHandler` functions as the event occur:
 When launched, various input logs from keyboard and mouse will be printed out to the console.
 
 ## Tips
-On Flora's main loop, Input events are processed before the `Render` function call.
+On `FloraApplication`'s main loop, Input events are processed before the `Render` function call.
 
 If you are using `View`, Mouse coordinates will be adjusted automatically to align with currently active `View`.
