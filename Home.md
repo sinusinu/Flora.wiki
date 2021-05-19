@@ -16,7 +16,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 
 # Input
 - [[Handling Keyboard and Mouse]]
-- Handling Game Controller
+- [[Handling Game Controller]]
 
 # Audio
 - Playing Music
