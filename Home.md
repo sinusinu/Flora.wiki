@@ -15,7 +15,7 @@ Flora is still in early development, so you should expect this wiki to go outdat
 - [[More of Gfx]]
 
 # Input
-- Handling Keyboard and Mouse
+- [[Handling Keyboard and Mouse]]
 - Handling Game Controller
 
 # Audio
