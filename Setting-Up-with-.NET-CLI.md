@@ -8,7 +8,7 @@ This document assumes that you have already installed .NET 5 SDK or newer.
 
 ## Setting Target Platform to x64
 
-:warning: Flora strictly supports x64 platform only. If any other platform (including Any CPU) is used, it may cause random crashes and memory corruption.
+###### :warning: Flora strictly supports x64 platform only. If any other platform (including Any CPU) is used, it may cause random crashes and memory corruption.
 
 1. Open `(Your project name).csproj` file with text editor.
 
@@ -67,7 +67,7 @@ Like this:
 4. Save.
 
 5. Place these files into `extlibs` folder.<br/>
-:warning: Get 64-bit version of these.
+###### :warning: Get 64-bit version of these.
 
 ```
 SDL2.dll
