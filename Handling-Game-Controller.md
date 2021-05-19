@@ -1,3 +1,5 @@
+###### ⚠️ This document is currently incorrect and will be fixed later.
+
 Handling Game Controller is very similar to [[Handling Keyboard and Mouse]].<br/>
 `IControllerHandler` can be used to receive controller events.
 
