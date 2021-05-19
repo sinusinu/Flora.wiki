@@ -1,5 +1,5 @@
-Flora provides an interface called `IInputHandler` for handling input.<br/>
-An active `IInputHandler` will receive events via its `On*` functions.
+Flora provides an interface called `IInputHandler` for handling keyboard and mouse input.<br/>
+An active `IInputHandler` will receive input events via its `On*` functions.
 
 The simplest way to implement it is making your `ApplicationCore` or `IScreen` also inherit `IInputHandler`.
 
