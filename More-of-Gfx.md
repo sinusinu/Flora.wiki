@@ -47,14 +47,6 @@ Sets the window mode. Available modes are:
 
 [[Sets the view.|Using View]]
 
-## TranslateScreenPointToViewPoint
-
-`(int vx, int vy) = Gfx.TranslateScreenPointToViewPoint(sx, sy);`
-
-Translates screen coordinates to view coordinates.<br/>
-Mouse events will give you screen coordinates - which might be misreading when using view.<br/>
-This function converts screen coordinates to view coordinates of currently active view.
-
 ## Begin
 
 `Gfx.Begin();`<br/>
