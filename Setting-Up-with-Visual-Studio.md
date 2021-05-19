@@ -12,7 +12,7 @@ If you have a different version, something might be a little bit different but o
 
 ## Setting Target Platform to x64
 
-:warning: Flora strictly supports x64 platform only. If any other platform (including Any CPU) is used, it may cause random crashes and memory corruption.
+###### :warning: Flora strictly supports x64 platform only. If any other platform (including Any CPU) is used, it may cause random crashes and memory corruption.
 
 1. On Solution Explorer, Right click your solution, Click `Properties`.
 
@@ -64,7 +64,7 @@ xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
 6. Save.
 
 7. Place these files into `extlibs` folder.<br/>
-:warning: Get 64-bit version of these.
+###### :warning: Get 64-bit version of these.
 
 ```
 SDL2.dll
