@@ -184,7 +184,7 @@ namespace FloraTest {
 
 Now texture will move in circle.
 
-Note that we are drawing texture on `-view.visibleWidth / 2f, -view.visibleHeight / 2f` because `view.visibleLeft` and `view.visibleTop` gets updated with moving view and using that value will make texture look like it's not moving.
+Note that the texture is being drawn on position `-view.visibleWidth / 2f, -view.visibleHeight / 2f` because `view.visibleLeft` and `view.visibleTop` gets updated with moving view and using that value here will make texture look like it's not moving.
 
 ## Scale
 
