@@ -1,6 +1,6 @@
 Let's write a simple program using Flora!
 
-In this document, the project is using the namespace `FloraTest`. Be aware of that before you copy-paste.
+In this document, the project is using the namespace `FloraTest`. Change that if you are copy-pasting into different project.
 
 ## Program.cs
 
