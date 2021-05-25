@@ -2,7 +2,7 @@
 
 Texts can be drawn using a `Font`. `Font` requires `TTF` font file to be loaded. 
 
-Same as Texture: Place any TrueType font file as `font.ttf` on build folder.
+ℹ️ Same as Texture: Place any TrueType font file as `font.ttf` on build folder.
 
 Begin with [[Simple Program]]:
 
