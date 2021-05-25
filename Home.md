@@ -19,9 +19,9 @@ Flora is still in early development, so you should expect this wiki to go outdat
 - [[Handling Game Controller]]
 
 # Audio
-- Playing Music
-- Playing Sound
+- [[Playing Music]]
+- [[Playing Sound]]
 
 # Utilities
-- Static Utilities
-- Using Preference
+- [[Static Utilities]]
+- [[Using Preference]]
