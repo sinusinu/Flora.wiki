@@ -263,7 +263,7 @@ namespace FloraTest {
         public override void Prepare() {
             texture = new Texture(PathUtils.Relative("test.png"));
 
-            view = new View(1280, 720, false);  // letterBox set to false
+            view = new View(1280, 720, false);
             Gfx.SetView(view);
         }
 
