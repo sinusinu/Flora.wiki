@@ -1,6 +1,6 @@
 Flora provides `Music` class for playing music.
 
-Unlike `Sound` which loads decoded sample data entirely on memory, `Music` streams and decodes audio file on the fly, small amount at a time. It makes `Music` a little bit more heavier than `Sound`, but it uses much less memory - compared to `Sound` which goes out of control very quickly with long audio files. Thus, `Music` is suitable for playing long background music.
+Unlike `Sound` which decodes and stores sample data entirely on memory, `Music` streams and decodes audio file on the fly, small amount at a time. It makes `Music` a little bit more heavier than `Sound`, but it uses much less memory - compared to `Sound` which goes out of control very quickly with long audio files. Thus, `Music` is suitable for playing long background music.
 
 Let's take a look!
 
