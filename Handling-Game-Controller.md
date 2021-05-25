@@ -71,17 +71,17 @@ Can you see the similarity?
 Make `MyCore` inherit `IControllerHandler`, and set it active with `Controller.SetControllerHandler(this)`.
 
 Then Flora will call these `IControllerHandler` functions:
-- OnAxisMotion(int which, ControllerAxis axis, float value)
+- `OnAxisMotion(int which, ControllerAxis axis, float value)`
   - Called when the axis is moved.
   - Axis can be one of `LeftX`, `LeftY`, `RightX`, `RightY`, `TriggerLeft`, `TriggerRight`.
   - `value` ranges from `-1` to `1`.
-- OnButtonDown(int which, ControllerButton button)
+- `OnButtonDown(int which, ControllerButton button)`
   - Called when the button is pressed.
-- OnButtonUp(int which, ControllerButton button)
+- `OnButtonUp(int which, ControllerButton button)`
   - Called when the button is released.
-- OnControllerAdded(int which)
+- `OnControllerAdded(int which)`
   - Called when the new controller is connected.
-- OnControllerRemoved(int which)
+- `OnControllerRemoved(int which)`
   - Called when the controller is disconnected.
 
 `which` refers to the ID of each controller.
