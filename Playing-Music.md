@@ -59,7 +59,7 @@ As soon as you run the application, music will start playing.
 
 Because `Music` handles low-level resources, it must be disposed by calling `Dispose()` function after use.
 
-## Inside of `Music`
+# Inside `Music`
 
 `Music` provides below properties:
 
