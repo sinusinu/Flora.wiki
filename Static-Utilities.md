@@ -8,4 +8,5 @@ In `Flora.Util` namespace, there are `*Utils` classes that provides some utility
 ## PathUtils
 
 - `PathUtils.Relative`
-  - Converts relative path to absolute path. This function does not get affected by working directory, and always points to the executable path.
+  - Converts relative path to absolute path.
+  - This function does not get affected by working directory, and will always point to the executable path.
