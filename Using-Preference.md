@@ -63,7 +63,8 @@ Notice that the `magic_number` is stored as `"123"`, not `123`. `Preference` sto
 
 # How to use `Preference`
 
-`Preference` can be loaded using `new Preference(path)`. `path` is where the values get stored, so it must be writable.
+`Preference` can be loaded using `new Preference(path)`. `path` is where the values get stored, so it must be writable.<br/>
+(If file does not exist, `Preference` will try to create the file.)
 
 `Preference` is consisted of key-value pair, just like `Dictionary`.
 
