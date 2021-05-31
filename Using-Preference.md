@@ -72,7 +72,7 @@ Notice that the `magic_number` is stored as `"123"`, not `123`. `Preference` sto
 
 - `Preference.GetValue*(key, [fallback])` can be used to retrieve values saved in `Preference`.
   - `*` can be `String`, `Int`, `Float`, `Bool`.
-  - `fallback` is given when the key is not found. To check if the key exists, use `Contains(key)`.
+  - `fallback` will be returned when the given key is not found. To check if the key exists, use `Contains(key)`.
 
 - `Preference.SetValue(key, value)` puts the given key-value pair into the preference.
 
