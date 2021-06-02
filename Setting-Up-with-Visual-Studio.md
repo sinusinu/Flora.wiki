@@ -1,6 +1,6 @@
 This document assumes that you are using Visual Studio Community 2019.
 
-If you have a different version, something might be a little bit different but overall process should be the same.
+If you have a different version, some things might be a little bit different but overall process should be the same.
 
 ## Creating a Project
 
