@@ -36,7 +36,7 @@ If you have a different version, some things might be a little bit different but
 
 2. Select `Flora.csproj` file from cloned Flora repository.
 
-3. On Solution Explorer, Right click `References` in your project, Click `Add Project Reference...`.
+3. On Solution Explorer, Right click your project, Click `References` → `Add Project Reference...`.
 
 4. Check `Flora`.
 
