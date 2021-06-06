@@ -25,7 +25,7 @@ With `using Flora`, we use:
   - Contains launch configuration for this app. For now we are using default values.
 - `MyCore`
   - We will take a look at this shortly after.
-- `FloraApplication`
+- `new FloraApplication(core, config)`
   - Starts the application with given `ApplicationCore` and `ApplicationConfiguration`.
 
 ## MyCore.cs
