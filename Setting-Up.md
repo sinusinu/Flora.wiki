@@ -1,6 +1,4 @@
-Since Flora is still in early development, it is currently provided only as a source project.
-
-Providing any easier way to setup(e.g. NuGet Package) won't be considered until enough developments are made into Flora.
+For now, Flora is provided only as a source project.
 
 ## Setting up Flora
 
