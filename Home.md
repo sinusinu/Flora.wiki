@@ -1,6 +1,6 @@
 Welcome to the Flora wiki!
 
-Be aware that Flora is currently developed mainly for personal use, so I will not provide any detailed support(which includes this wiki).
+Be aware that Flora is currently developed mainly for personal use, so I will not provide any detailed support.
 
 # Getting Started
 - [[Setting Up]]
