@@ -3,7 +3,7 @@
 `Texture` is an image that can be drawn on screen. `BMP`, `JPG`, `PNG` files can be loaded as a `Texture`.<br/>
 
 ℹ️ Before starting, Place any PNG file with size bigger than (32, 32) as `test.png` on build folder. (where built exe file gets placed)<br/>
-(You could use the same post-build script to automate copying images too)
+You could use the post-build action to automate copying images too!
 
 Begin with [Simple Program](https://github.com/sinusinu/Flora/wiki/Simple-Program):
 
