@@ -34,7 +34,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             font.Draw("Hello Flora!", 0, 0);
             Gfx.End();
         }
@@ -89,7 +90,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
 
             font.SetScale(0.33f);
             font.SetColor(0.33f, 0.33f, 0.33f, 1f);
