@@ -35,7 +35,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, 0, 0);
             Gfx.End();
         }
@@ -55,7 +56,7 @@ On `Render`, `texture` is drawn at (x, y) coordinate of (0, 0).
 
 Flora uses top-left origin coordinate. (0, 0) is the most top-left spot, x-positive is right, y-positive is bottom.
 
-By the way, `Gfx.Begin(0, 0, 0)` clears screen with black color. We'll see about this [[some time later|More of Gfx]].
+`Gfx.Clear(0, 0, 0)` clears screen with black color.
 
 Because `Texture` handles low-level resources, it must be disposed by calling `Dispose()` function after use. Best way to do it is calling it in `ApplicationCore`'s `Cleanup()` function, making both `ApplicationCore` and `Texture` gets cleaned up at the same time.
 
@@ -95,7 +96,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, 0, 0);
             Gfx.Draw(region, 0, 100);
             Gfx.End();
@@ -110,7 +112,7 @@ namespace FloraTest {
 
 Now we're drawing part of `texture` on (0, 100)!
 
-`new TextureRegion(texture, 0, 0, 32, 32)` means this `TextureRegion` will refer to the part of the `texture` from `x = 0, y = 0` to `x = 32, y = 32`.
+`new TextureRegion(texture, 0, 0, 32, 32)` means this `TextureRegion` refer to the part of the `texture` from `x = 0, y = 0` to `x = 32, y = 32`.
 
 `TextureRegion` can be drawn in the same way `Texture` is drawn on screen.
 
