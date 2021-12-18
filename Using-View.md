@@ -55,7 +55,7 @@ namespace FloraTest {
 
 `new View(1920, 1080, true);` creates a `View` with size of `1920 * 1080`, letterboxed.
 
-Newly created `View` must be applied to `Gfx` by calling `Gfx.SetView(view)` to be effective.
+Newly created `View` must be applied to `Gfx` by calling `Gfx.SetView(view)`.
 
 `View` does not need to be disposed.
 
