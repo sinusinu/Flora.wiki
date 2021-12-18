@@ -1,4 +1,4 @@
-This document assumes that you are using Visual Studio Community 2019.
+This document assumes that you are using Visual Studio Community 2022.
 
 If you have a different version, some things might be a little bit different but overall process should be the same.
 
@@ -6,9 +6,9 @@ If you have a different version, some things might be a little bit different but
 
 1. Open Visual Studio.
 
-2. Create new `Console Application` project. Fill out the details.
+2. Create new `Console App` project. Fill out the details.
 
-3. Set Target Framework to `.NET 5.0` or newer.
+3. Set Target Framework to `.NET 6.0` or newer.
 
 ## Setting Target Platform to x64
 
@@ -22,7 +22,7 @@ If you have a different version, some things might be a little bit different but
 
 4. On `Active solution platform:`, Click `<New...>`.
 
-5. Select `x64` as the new platform, and Press `OK`.
+5. Select `x64` as the new platform, Set `Copy settings from:` to `<Empty>`, and Press `OK`.
 
 6. On `Active solution platform:`, Click `<Edit...>`.
 
@@ -36,7 +36,7 @@ If you have a different version, some things might be a little bit different but
 
 2. Select `Flora.csproj` file from cloned Flora repository.
 
-3. On Solution Explorer, Right click your project, Click `References` → `Add Project Reference...`.
+3. On Solution Explorer, Right click on `Dependencies` under your project, Click `Add Project Reference...`.
 
 4. Check `Flora`.
 
@@ -54,9 +54,9 @@ By using simple post-build event, we can automate copying process.
 
 3. On Solution Explorer, Right click your project, Click `Properties`.
 
-4. Open `Build Events` pane.
+4. Navigate to `Build` → `Events`.
 
-5. Copy-paste this line into `Post-build event command line:`:<br/>
+5. Copy-paste this line into `Post-build event`:<br/>
 ```cmd
 xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
 ```
@@ -67,19 +67,19 @@ xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
 ###### :warning: Get 64-bit version of these.
 
 ```
-SDL2.dll
+SDL2.dll (at least 2.0.18)
 
-SDL2_image.dll
+SDL2_image.dll (at least 2.0.5)
 - libjpeg-9.dll
 - libpng16-16.dll
 - libtiff-5.dll
 - libwebp-7.dll
 - zlib1.dll
 
-SDL2_ttf.dll
+SDL2_ttf.dll (at least 2.0.15)
 - libfreetype-6.dll
 
-soloud_x64.dll
+soloud_x64.dll (at least 20200207)
 ```
 
 ## All done!
