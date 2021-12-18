@@ -26,8 +26,8 @@ Gets the current drawing color.
 `int width = Gfx.GetClientWidth();`<br/>
 `int height = Gfx.GetClientHeight();`
 
-Gets the size of the window.
-Since SDL2 returns both metrics at the same time, `Width`/`Height` functions work by querying both metrics and simply discarding unwanted value.
+Gets the size of the window.<br/>
+Since SDL2 returns both metrics at the same time, `Width`/`Height` functions work by querying both metrics and simply discarding unwanted value.<br/>
 If you want to get both width and height, use `GetClientSize()`.
 
 ## SetClientSize
@@ -36,7 +36,7 @@ If you want to get both width and height, use `GetClientSize()`.
 `Gfx.SetClientWidth(int width);`<br/>
 `Gfx.SetClientHeight(int height);`
 
-Sets the size of the window. Does nothing when on fullscreen.
+Sets the size of the window. Does nothing when on fullscreen.<br/>
 Same warning as `GetClientSize` ones, use `SetClientSize(int, int)` if you want to set both metrics.
 
 ## SetWindowMode
