@@ -50,12 +50,18 @@ Sets the window mode. Available modes are:
 ## Begin
 
 `Gfx.Begin();`<br/>
-`Gfx.Begin(byte, byte, byte);`<br/>
-`Gfx.Begin(float, float, float);`<br/>
-`Gfx.Begin(Color);`
 
-Clear the screen and starts drawing state.<br/>
-All `Draw` calls must be in between `Begin` and `End`.<br/>
+Starts the drawing state.<br/>
+All drawing calls(`Clear`, `Draw`...) must be placed in between `Begin` and `End`.
+
+## Clear
+
+`Gfx.Clear();`<br/>
+`Gfx.Clear(byte, byte, byte);`<br/>
+`Gfx.Clear(float, float, float);`<br/>
+`Gfx.Clear(Color);`
+
+Clear the screen.<br/>
 Receives optional clear color. If not given, screen will be cleared with current drawing color.
 
 ## Draw
