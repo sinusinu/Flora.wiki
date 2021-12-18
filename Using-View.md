@@ -40,7 +40,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, 0, 0);
             Gfx.End();
         }
@@ -105,7 +106,8 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, view.visibleLeft, view.visibleTop, view.visibleWidth, view.visibleHeight);
             Gfx.End();
         }
@@ -170,7 +172,8 @@ namespace FloraTest {
             view.positionX = MathF.Cos(tmp) * 300f;
             view.positionY = MathF.Sin(tmp) * 300f;
 
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, -view.visibleWidth / 2f, -view.visibleHeight / 2f, view.visibleWidth, view.visibleHeight);
             Gfx.End();
         }
@@ -227,7 +230,8 @@ namespace FloraTest {
 
             view.zoom = MathF.Sin(tmp) + 1f;
 
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, -view.visibleWidth / 2f, -view.visibleHeight / 2f, view.visibleWidth, view.visibleHeight);
             Gfx.End();
         }
@@ -284,7 +288,8 @@ namespace FloraTest {
 
             view.rotation = tmp;
 
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
+            Gfx.Clear(0, 0, 0);
             Gfx.Draw(texture, -view.visibleWidth / 2f, -view.visibleHeight / 2f, view.visibleWidth, view.visibleHeight);
             Gfx.End();
         }
