@@ -45,7 +45,7 @@ namespace FloraTest {
                 soundTimer %= 2f;
             }
 
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
             Gfx.End();
         }
 
