@@ -66,7 +66,7 @@ After applying the view, you can draw just like you did previously; but the text
 Without `View`, Flora uses top-left origin, and only the area from (0, 0) to (window width, window height) can be seen.
 
 With `View`, Flora uses center origin, and area of size given when creating `View` can be seen.<br/>
-Think of it as if there is an infinitely large paper, and you are looking a part of it through the camera.
+Think of it as if there is an infinitely large surface, and you are looking a part of it through the camera.
 
 Visible area of the `View` is always at least of given size at its creation. If `letterBox` was set to `true`, outside the region of given size won't be drawn, enforcing the given aspect ratio. It is good for hiding not-to-be-seen offscreen junks, but the empty areas might be distracting.
 
