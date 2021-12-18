@@ -37,7 +37,7 @@ If you want to get both width and height, use `GetClientSize()`.
 `Gfx.SetClientHeight(int height);`
 
 Sets the size of the window. Does nothing when on fullscreen.<br/>
-Same warning as `GetClientSize` ones, use `SetClientSize(int, int)` if you want to set both metrics.
+Same warning as `GetClientSize`, use `SetClientSize(int, int)` if you want to set both metrics.
 
 ## SetWindowMode
 
