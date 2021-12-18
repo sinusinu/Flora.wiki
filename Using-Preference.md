@@ -43,7 +43,7 @@ namespace FloraTest {
         }
 
         public override void Render(float delta) {
-            Gfx.Begin(0, 0, 0);
+            Gfx.Begin();
             Gfx.End();
         }
 
