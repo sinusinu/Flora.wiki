@@ -92,4 +92,4 @@ When launched, various input logs from keyboard and mouse will be printed out to
 ## Tips
 On `FloraApplication`'s main loop, Input events are fired right before the `Render` function call.
 
-If you are using `View`, Mouse coordinates will be adjusted automatically to align with currently active `View`. That is, if you have a `View` set with position of `(100, 0)` and you click the center point of the window, `OnMouse*` functions will report `(100, 0)` as clicked point.
+If you are using `View`, Mouse coordinates will be adjusted automatically to align with currently active `View`. That is, if you have a `View` set with position of `(100, 0)` and you click the center point of the window, `OnMouse*` functions will report `(100, 0)` as the clicked position.
