@@ -79,7 +79,7 @@ SDL2_image.dll (2.0.5)
 - libwebp-7.dll
 - zlib1.dll
 
-SDL2_ttf.dll (2.0.15)
+SDL2_ttf.dll (2.0.18)
 - libfreetype-6.dll
 
 soloud_x64.dll (20200207)
