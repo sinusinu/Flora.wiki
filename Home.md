@@ -1,4 +1,4 @@
-# Attention: Currently a big rework is being planned, so consider these documents obsolete(and highly-possibly wrong).
+# Attention: Currently a big rework is being planned, so consider these documents obsolete(and very likely wrong).
 
 Welcome to the Flora wiki!
 
