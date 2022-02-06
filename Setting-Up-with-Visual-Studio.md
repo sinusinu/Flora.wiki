@@ -67,19 +67,19 @@ xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
 ###### :warning: Get 64-bit version of these.
 
 ```
-SDL2.dll (at least 2.0.18)
+SDL2.dll (2.0.18)
 
-SDL2_image.dll (at least 2.0.5)
+SDL2_image.dll (2.0.5)
 - libjpeg-9.dll
 - libpng16-16.dll
 - libtiff-5.dll
 - libwebp-7.dll
 - zlib1.dll
 
-SDL2_ttf.dll (at least 2.0.15)
+SDL2_ttf.dll (2.0.15)
 - libfreetype-6.dll
 
-soloud_x64.dll (at least 20200207)
+soloud_x64.dll (20200207)
 ```
 
 ## All done!
