@@ -17,12 +17,13 @@ using static Flora.ApplicationConfiguration;
 namespace FloraTest {
     class Program {
         static void Main(string[] args) {
-            ApplicationConfiguration config = new ApplicationConfiguration();
-            config.width = 1280;
-            config.height = 720;
-            config.windowTitle = "My Awesome Game";
-            config.windowFlags = 0;
-            config.renderFlags = FloraRenderFlags.Vsync;
+            ApplicationConfiguration config = new ApplicationConfiguration() {
+                width = 800,
+                height = 600,
+                windowTitle = "My Awesome Game",
+                windowFlags = 0,
+                renderFlags = ApplicationConfiguration.FloraRenderFlags.Vsync
+            };
             MyCore core = new MyCore();
             new FloraApplication(core, config);
         }
