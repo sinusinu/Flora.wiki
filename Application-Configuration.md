@@ -21,8 +21,8 @@ namespace FloraTest {
             config.width = 1280;
             config.height = 720;
             config.windowTitle = "My Awesome Game";
-            config.windowFlags = FloraWindowFlags.Shown | FloraWindowFlags.Resizable;
-            config.renderFlags = FloraRenderFlags.Accelerated | FloraRenderFlags.Vsync;
+            config.windowFlags = 0;
+            config.renderFlags = FloraRenderFlags.Vsync;
             MyCore core = new MyCore();
             new FloraApplication(core, config);
         }
@@ -34,15 +34,11 @@ Currently `ApplicationConfiguration` has 5 variables that can be set.
 - `width` and `height` sets the size of window.
 - `windowTitle` sets the title of the window.
 - `windowFlags` is a bitmask that is used in creating window.
-  - `FloraWindowFlags.Shown` makes window visible.
-  - `FloraWindowFlags.Hidden` makes window invisible.
   - `FloraWindowFlags.Maximized` makes window maximized at start.
   - `FloraWindowFlags.Minimized` makes window minimized at start. Be aware that `ApplicationCore.Render` will not be called when the window is minimized.
   - `FloraWindowFlags.Resizable` makes window resizable.
   - `FloraWindowFlags.Borderless` makes window borderless.
-  - Default value is `FloraWindowFlags.Shown`.
+  - Default value is 0.
 - `renderFlags` is a bitmask that is used in creating renderer.
-  - `FloraRenderFlags.Software` makes Flora to use software renderer. Only use when troubleshooting.
-  - `FloraRenderFlags.Accelerated` makes Flora to use hardware-accelerated renderer. Use this whenever possible.
   - `FloraRenderFlags.Vsync` makes renderer sync in display refresh rate(a.k.a. V-sync).
-  - Default value is `FloraRenderFlags.Accelerated | FloraRenderFlags.Vsync`.
+  - Default value is `FloraRenderFlags.Vsync`.
