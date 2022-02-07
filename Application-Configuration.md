@@ -12,8 +12,6 @@ Begin with [Simple Program](https://github.com/sinusinu/Flora/wiki/Simple-Progra
 using Flora;
 using System;
 
-using static Flora.ApplicationConfiguration;
-
 namespace FloraTest {
     class Program {
         static void Main(string[] args) {
