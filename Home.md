@@ -1,8 +1,8 @@
-# Attention: Currently a big rework is being planned, so consider these documents obsolete(and very likely wrong).
-
 Welcome to the Flora wiki!
 
-Be aware that Flora is currently developed mainly for personal use, so I will not provide any detailed support.
+Be aware that Flora is currently developed mainly for personal use. That means:
+- This wiki might get super outdated because maintaining wiki is really low on priority.
+- I will not provide any detailed support.
 
 # Getting Started
 - [[Setting Up]]
