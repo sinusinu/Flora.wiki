@@ -14,7 +14,7 @@ using Flora.Gfx;
 using Flora.Util;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Font font;
 
         public override void Prepare() {
@@ -69,7 +69,7 @@ using Flora.Gfx;
 using Flora.Util;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Font font;
 
         public override void Prepare() {

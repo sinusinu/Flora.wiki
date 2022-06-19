@@ -1,7 +1,7 @@
 Flora provides an interface called `IInputHandler` for handling keyboard and mouse input.<br/>
 An active `IInputHandler` will receive input events via its `On*` functions.
 
-The simplest way to implement it is making your `ApplicationCore` or `IScreen` also inherit `IInputHandler`.
+The simplest way to implement it is making your `FloraCore` or `IScreen` also inherit `IInputHandler`.
 
 Let's take a look!
 
@@ -16,7 +16,7 @@ using Flora.Input;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore, IInputHandler {  // Note the addition of IInputHandler
+    class MyCore : FloraCore, IInputHandler {  // Note the addition of IInputHandler
 
         public override void Prepare() {
             Input.SetInputHandler(this);

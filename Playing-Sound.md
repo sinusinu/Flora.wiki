@@ -18,7 +18,7 @@ using Flora.Gfx;
 using Flora.Util;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Sound sound;
         float soundTimer = 0f;
 

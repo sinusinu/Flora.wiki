@@ -16,7 +16,7 @@ using Flora.Gfx;
 using Flora.Util;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Texture texture;
         View view;
 
@@ -82,7 +82,7 @@ using Flora.Gfx;
 using Flora.Util;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Texture texture;
         View view;
 
@@ -141,7 +141,7 @@ using Flora.Util;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Texture texture;
         View view;
 
@@ -200,7 +200,7 @@ using Flora.Util;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Texture texture;
         View view;
 
@@ -258,7 +258,7 @@ using Flora.Util;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Texture texture;
         View view;
 

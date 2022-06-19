@@ -10,7 +10,7 @@ using Flora;
 using Flora.Gfx;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         IScreen currentScreen = null;
         IScreen pendingScreen = null;
 
@@ -101,7 +101,7 @@ namespace FloraTest {
 }
 ```
 
-You can see that `IScreen` interface have all the same functions with `ApplicationCore` except `Prepare`.
+You can see that `IScreen` interface have all the same functions with `FloraCore` except `Prepare`.
 
 That's because Flora guarantees to be already initialized when any of `IScreen`-inheriting object is being constructed. So any preparation can be done in constructor, instead of having separate `Prepare` function.
 

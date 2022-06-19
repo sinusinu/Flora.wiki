@@ -12,7 +12,7 @@ using Flora;
 namespace FloraTest {
     class Program {
         static void Main(string[] args) {
-            ApplicationConfiguration config = new ApplicationConfiguration();
+            FloraConfig config = new FloraConfig();
             MyCore core = new MyCore();
             new FloraApplication(core, config);
         }
@@ -21,12 +21,12 @@ namespace FloraTest {
 ```
 
 With `using Flora`, we use:
-- `ApplicationConfiguration`
+- `FloraConfig`
   - Contains launch configuration for this app. For now we are using default values.
 - `MyCore`
   - We will take a look at this shortly after.
 - `new FloraApplication(core, config)`
-  - Starts the application with given `ApplicationCore` and `ApplicationConfiguration`.
+  - Starts the application with given `FloraCore` and `FloraConfig`.
 
 ## MyCore.cs
 
@@ -37,7 +37,7 @@ using Flora;
 using Flora.Gfx;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         public override void Prepare() {
             
         }
@@ -66,8 +66,8 @@ namespace FloraTest {
 }
 ```
 
-`MyCore` inherits `ApplicationCore`, which provide functions that works as the main logic of your application.
-`ApplicationCore` provides 6 functions you can override:
+`MyCore` inherits `FloraCore`, which provide functions that works as the main logic of your application.
+`FloraCore` provides 6 functions you can override:
 - `Prepare()`
   - This function is called when your core is being created. Difference between the constructor and `Prepare()` is that in `Prepare()`, Flora is guaranteed to be already initialized - so you can use functions of Flora to prepare "Flora things" e.g. `Texture` or `Music`.
 - `Pause()`

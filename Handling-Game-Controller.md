@@ -17,7 +17,7 @@ using Flora.Util;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore, IControllerHandler {  // Note the addition of IControllerHandler
+    class MyCore : FloraCore, IControllerHandler {  // Note the addition of IControllerHandler
         public override void Prepare() {
             Controller.SetControllerHandler(this);
         }
@@ -104,7 +104,7 @@ using System;
 using System.Text;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         StringBuilder sb = new StringBuilder();
 
         public override void Prepare() {

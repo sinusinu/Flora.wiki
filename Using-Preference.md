@@ -15,7 +15,7 @@ using Flora.Util;
 using System;
 
 namespace FloraTest {
-    class MyCore : ApplicationCore {
+    class MyCore : FloraCore {
         Preference pref;
 
         public override void Prepare() {
