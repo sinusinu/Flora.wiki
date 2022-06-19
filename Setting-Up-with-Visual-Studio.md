@@ -68,17 +68,7 @@ xcopy "$(ProjectDir)extlibs\\*.*" "$(TargetDir)" /Y
 
 ```
 SDL2.dll (2.0.22)
-
-SDL2_image.dll (2.0.5)
-- libjpeg-9.dll
-- libpng16-16.dll
-- libtiff-5.dll
-- libwebp-7.dll
-- zlib1.dll
-
 SDL2_ttf.dll (2.0.18)
-- libfreetype-6.dll
-
 soloud_x64.dll (20200207)
 ```
 
