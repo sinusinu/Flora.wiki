@@ -2,11 +2,9 @@ For now, Flora is provided only as a source project.
 
 ## Setting up Flora
 
-1. Clone this repository with ```git clone https://github.com/sinusinu/Flora```
+1. Clone this repository with ```git clone --recursive https://github.com/sinusinu/Flora```. Notice the ```--recursive```: we need to fetch submodules too!
 
-2. Fetch submodules with ```git submodule update --init```
-
-3. Take a note to the location of cloned repository.
+2. Take a note of the location of the cloned repository.
 
 ## Setting up your project
 
