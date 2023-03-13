@@ -1,4 +1,4 @@
-### NOTE: this document is currently wrong, please refer to `FloraConfig.cs` for more info
+### NOTE: this document is currently wrong, please refer to `FloraConfig.cs`
 
 &nbsp;
 
