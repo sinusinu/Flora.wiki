@@ -1,3 +1,9 @@
+### NOTE: this document is currently wrong, please refer to `FloraConfig.cs` for more info
+
+&nbsp;
+
+&nbsp;
+
 Let's set some configuration on our application!
 
 As you've seen, there is a `FloraConfig` object that gets fed into `new FloraApplication(core, config)` on `Program.cs`.
